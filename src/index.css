@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { @apply border-iron-800; }
+  body { @apply font-body text-iron-200 antialiased bg-iron-900; }
+  h1, h2, h3, h4, h5, h6 { @apply font-heading; }
+}

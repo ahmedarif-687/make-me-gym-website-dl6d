@@ -1,0 +1,6 @@
+// Auto-generated image assets — do not edit manually
+// Images are added here by the generate_image tool
+export const heroGym = "https://images.unsplash.com/photo-1597076537061-a6b58163aa45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDYwMjl8MHwxfHNlYXJjaHwxfHxkYXJrJTIwZHJhbWF0aWMlMjBneW0lMjBpbnRlcmlvciUyMHdpdGglMjBoZWF2eSUyMHdlaWdodHMlMjAlMjBiYXJ8ZW58MHwwfHx8MTc3NjA2NTkyNXww&ixlib=rb-4.1.0&q=80&w=1080";
+export const trainerPhoto = "https://images.unsplash.com/photo-1556817411-92f5ec899a55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDYwMjl8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwZXJzb25hbCUyMHRyYWluZXIlMjBjb2FjaGluZyUyMGF0aGxldGUlMjBpbiUyMHxlbnwwfDB8fHwxNzc2MDY1OTI1fDA&ixlib=rb-4.1.0&q=80&w=1080";
+export const groupClass = "https://images.unsplash.com/photo-1607962837359-5e7e89f86776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDYwMjl8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwZ3JvdXAlMjBvZiUyMGF0aGxldGVzJTIwZG9pbmclMjBmdW5jdGlvbmFsJTIwdHJhaW5pbnxlbnwwfDB8fHwxNzc2MDY2Mjk2fDA&ixlib=rb-4.1.0&q=80&w=1080";
+export const spaArea = "https://images.unsplash.com/photo-1770625467906-acfebcd5228b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MDYwMjl8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBneW0lMjBzcGElMjBzYXVuYSUyMHdlbGxuZXNzJTIwYXJlYSUyMCUyMHRvd2VscyUyMCUyMHdvb2QlMjAlMjB8ZW58MHwwfHx8MTc3NjA2NjI5N3ww&ixlib=rb-4.1.0&q=80&w=1080";
